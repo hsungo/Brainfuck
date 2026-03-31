@@ -2,7 +2,7 @@
 ![Platform](https://img.shields.io/badge/Platform-Windows-lightgrey.svg)
 ![License](https://img.shields.io/badge/License-MIT-green.svg)
 
-# Brainfuck Interpreter in C
+# Brainfuck Interpreter 
 
 A Brainfuck interpreter implemented in C. 
 
